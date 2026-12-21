@@ -14,15 +14,45 @@
 
 ---
 
-## About
+## ✨ A little about me
 
-I’m a Computer Science & Business Systems undergraduate at **Netaji Subhash Engineering College**, focused on building backend applications and reliable APIs.
+<div align="center">
 
-My work centers on **Java, Spring Boot, Python, and SQL**, with hands-on project experience in REST API development, authentication, relational databases, and event-driven application design.
+### I like turning complex problems into clean, dependable backend systems.
 
-- **Focus:** Backend engineering · Microservices · API design
-- **Currently exploring:** Distributed systems and scalable backend architecture
-- **Open to:** Software Engineer and Backend Developer internship opportunities
+</div>
+
+Hey! I’m a **Computer Science & Business Systems undergraduate at Netaji Subhash Engineering College (2023–2027)** who enjoys working behind the scenes — where APIs connect, data flows, and applications come to life.
+
+I build with **Java, Spring Boot, Python, and SQL**. From designing REST endpoints and securing user access to experimenting with event-driven workflows, I’m interested in understanding not just *how* software works, but *why* it works well.
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+🛠️ **BUILD**
+
+<br/>Backend services<br/>REST APIs<br/>Clean code
+
+</td>
+<td width="33%" align="center">
+
+🧠 **EXPLORE**
+
+<br/>Microservices<br/>Distributed systems<br/>System design
+
+</td>
+<td width="33%" align="center">
+
+🌱 **GROW**
+
+<br/>Learn by building<br/>Solve real problems<br/>Improve every iteration
+
+</td>
+</tr>
+</table>
+
+<sub>Currently looking for opportunities to contribute, learn, and grow as a Software Engineer / Backend Developer intern.</sub>
 
 ## Technical toolkit
 
