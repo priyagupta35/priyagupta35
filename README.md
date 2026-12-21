@@ -56,70 +56,104 @@ I build with **Java, Spring Boot, Python, and SQL**. From designing REST endpoin
 
 **Also familiar with:** Spring MVC, Spring Data JPA, Spring Security, JWT, BCrypt, Role-Based Access Control, REST APIs, OpenAPI, Swagger, Docker Compose.
 
-## Selected work
+## 🚀 Projects
 
 <p align="center">
-  <sub> A few things I’ve designed, built, and explored — from backend services to event-driven workflows. </sub>
+  <i>Practical builds, thoughtful backend design, and continuous learning.</i>
 </p>
 
-### 01 · 📰 [TechPulse](https://github.com/priyagupta35/techpulse)
-**Technology news aggregation platform**
+<div align="center">
 
-A multi-service backend that brings together scheduled technology-news ingestion, article delivery, and AI-assisted summaries.
+### 📰 TechPulse
+**A smarter way to follow technology news**
 
-- **Ingestion pipeline** — scheduled fetching, parsing, and duplicate filtering.
-- **Secure delivery** — REST endpoints protected with JWT and role-based access.
-- **Service separation** — independent ingestion and delivery services.
-- **AI integration** — article summarization support.
+[![Java](https://img.shields.io/badge/Java-17-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/) [![Spring Boot](https://img.shields.io/badge/Spring_Boot-Backend-6DB33F?style=flat-square&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot) [![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
 
-<sub>JAVA 17　·　SPRING BOOT　·　SPRING SECURITY　·　POSTGRESQL　·　MYSQL　·　SPRING AI　·　DOCKER</sub>
+</div>
 
-[Main repository](https://github.com/priyagupta35/techpulse)　·　[Ingestion service](https://github.com/priyagupta35/news-ingestion-service)　·　[Delivery service](https://github.com/priyagupta35/news-delivery-service)　·　[Docker setup](https://github.com/priyagupta35/techpulse-docker)
+TechPulse is a **multi-service technology news platform** built to collect articles from external sources, organize them, and make them available through a dedicated delivery API. It separates the ingestion workflow from the consumer-facing service, making the system easier to maintain and extend. The project also explores AI-assisted article summaries to help readers get the key points quickly.
 
----
+**What it does**
+- Fetches technology news on a schedule and processes incoming articles.
+- Filters duplicate content before it reaches the application.
+- Exposes REST APIs for retrieving and managing article data.
+- Applies JWT authentication and role-based access control to protected endpoints.
+- Experiments with AI-assisted article summarization.
 
-### 02 · 🚚 [LogiStream](https://github.com/priyagupta35/LogiStream)
-**Event-driven logistics application**
+**Built with:** Java 17 · Spring Boot · Spring Security · Spring AI · PostgreSQL · MySQL · Docker
 
-A logistics workflow prototype covering order dispatch, driver allocation, and delivery tracking through connected services.
-
-- **Event streaming** — Kafka-based order and delivery events.
-- **Driver discovery** — Redis GEO for nearby-driver lookup.
-- **Live visibility** — WebSocket tracking with Prometheus metrics.
-- **Operations view** — Streamlit dashboard for monitoring workflows.
-
-<sub>PYTHON　·　FASTAPI　·　KAFKA　·　REDIS　·　POSTGRESQL　·　DOCKER　·　STREAMLIT</sub>
-
-[Explore LogiStream](https://github.com/priyagupta35/LogiStream)
+**Explore the code:** [Platform](https://github.com/priyagupta35/techpulse) · [Ingestion service](https://github.com/priyagupta35/news-ingestion-service) · [Delivery service](https://github.com/priyagupta35/news-delivery-service) · [Docker setup](https://github.com/priyagupta35/techpulse-docker)
 
 ---
 
-### 03 · 💳 [ExpenseFlow](https://github.com/priyagupta35/ExpenseFlow)
-**Personal finance REST API**
+<div align="center">
 
-A backend service for managing income, expenses, categories, and financial summaries with authenticated, user-scoped access.
+### 🚚 LogiStream
+**An event-driven logistics and delivery workflow**
 
-- **Authentication** — JWT-based sessions and BCrypt password hashing.
-- **Data isolation** — user-scoped transactions and categories.
-- **Insights** — monthly and category-wise summaries.
-- **API usability** — interactive Swagger UI documentation.
+[![Python](https://img.shields.io/badge/Python-FastAPI-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/) [![Kafka](https://img.shields.io/badge/Apache_Kafka-Event_Streaming-231F20?style=flat-square&logo=apachekafka&logoColor=white)](https://kafka.apache.org/) [![Redis](https://img.shields.io/badge/Redis-Geo_Search-DC382D?style=flat-square&logo=redis&logoColor=white)](https://redis.io/)
 
-<sub>JAVA　·　SPRING BOOT　·　SPRING SECURITY　·　JPA　·　POSTGRESQL　·　DOCKER</sub>
+</div>
 
-[Source code](https://github.com/priyagupta35/ExpenseFlow)　·　[Live API](https://expenseflow-1-n72u.onrender.com)　·　[Swagger documentation](https://expenseflow-1-n72u.onrender.com/swagger-ui/index.html)
+LogiStream is a **logistics workflow application** focused on the movement of an order from dispatch to delivery. It brings together event streaming, location-aware driver discovery, and real-time tracking to model how different parts of a delivery system communicate. An operations dashboard provides a convenient view of activity and system signals.
+
+**What it does**
+- Uses Kafka events to coordinate order and delivery workflow updates.
+- Uses Redis GEO capabilities to identify nearby drivers.
+- Persists application data in PostgreSQL.
+- Streams tracking updates through WebSockets.
+- Exposes operational metrics with Prometheus and presents workflow information in a Streamlit dashboard.
+
+**Built with:** Python · FastAPI · Apache Kafka · Redis GEO · PostgreSQL · WebSockets · Prometheus · Streamlit · Docker
+
+**Explore the code:** [LogiStream repository](https://github.com/priyagupta35/LogiStream)
 
 ---
 
-### 04 · 🧩 [Java DSA Practice](https://github.com/priyagupta35/java-dsa-practice)
-**Problem-solving fundamentals**
+<div align="center">
 
-A growing collection of Java implementations focused on strengthening core data structures and algorithmic thinking.
+### 💳 ExpenseFlow
+**A secure API for personal expense management**
 
-Arrays and strings　·　Recursion　·　Linked lists　·　Binary search　·　Stacks and queues
+[![Java](https://img.shields.io/badge/Java-Spring_Boot-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/) [![JWT](https://img.shields.io/badge/JWT-Authentication-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)](https://jwt.io/)
 
-<sub>JAVA　·　DATA STRUCTURES　·　ALGORITHMS</sub>
+</div>
 
-[View the repository](https://github.com/priyagupta35/java-dsa-practice)
+ExpenseFlow is a **personal finance REST API** designed to help users record and organize income and expenses. It focuses on secure access and keeping each user's financial records scoped to their account. The API also provides summary endpoints that make it easier to understand spending patterns over time.
+
+**What it does**
+- Supports authenticated access using JWT and BCrypt password hashing.
+- Organizes income, expenses, and categories for individual users.
+- Keeps transaction data scoped to the authenticated user.
+- Provides monthly and category-wise financial summaries.
+- Documents endpoints through an interactive Swagger UI.
+
+**Built with:** Java · Spring Boot · Spring Security · Spring Data JPA · PostgreSQL · Docker
+
+**Try it:** [Source code](https://github.com/priyagupta35/ExpenseFlow) · [Live API](https://expenseflow-1-n72u.onrender.com) · [Swagger UI](https://expenseflow-1-n72u.onrender.com/swagger-ui/index.html)
+
+---
+
+<div align="center">
+
+### 🧩 Java DSA Practice
+**Building strong foundations, one problem at a time**
+
+[![Java](https://img.shields.io/badge/Java-Algorithms-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
+
+</div>
+
+This repository is a **hands-on collection of data structure and algorithm implementations in Java**. It serves as a space to practise problem-solving, understand core concepts through code, and improve the ability to choose suitable approaches for different programming problems.
+
+**Topics covered**
+- Arrays and strings
+- Recursion and linked lists
+- Binary search
+- Stacks and queues
+
+**Built with:** Java · Data Structures · Algorithms
+
+**Explore the code:** [Java DSA Practice](https://github.com/priyagupta35/java-dsa-practice)
 
 ## GitHub activity
 
