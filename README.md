@@ -1,80 +1,84 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=180&section=header&text=PRIYA%20GUPTA&fontSize=46&fontColor=ffffff&fontAlignY=42&desc=Software%20Engineer%20%7C%20Backend%20Developer&descSize=17&descAlignY=68" width="100%" alt="Priya Gupta banner" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,50:243B55,100:4776A8&height=205&section=header&text=PRIYA%20GUPTA&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=BACKEND%20SOFTWARE%20ENGINEERING%20%7C%20JAVA%20%7C%20PYTHON&descSize=14&descAlignY=68" width="100%" alt="Priya Gupta — Backend Software Engineering" />
 
 <p>
-  <a href="https://www.linkedin.com/in/priya-gupta35"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:priyaguptaindia56@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/priyagupta35"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/priya-gupta35"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:priyaguptaindia56@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/priyagupta35"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
+
+<sub> B.Tech · Computer Science & Business Systems · 2023–2027 · Kolkata, India </sub>
 
 </div>
 
-## <img src="https://img.shields.io/badge/01-ABOUT%20ME-6C63FF?style=flat-square" />
-
-I’m a **Computer Science & Business Systems undergraduate (2023–2027)** at **Netaji Subhash Engineering College, Kolkata**, focused on backend software development.
-
-I enjoy designing and building backend applications, developing RESTful services, and working with databases and distributed-system fundamentals. My primary development stack is **Java, Spring Boot, Python, and SQL**.
-
-- 🎓 B.Tech, Computer Science & Business Systems
-- 💡 Areas of interest: Backend Engineering, Microservices, API Design
-- 🎯 Currently seeking software engineering and backend development internship opportunities
-
 ---
 
-## <img src="https://img.shields.io/badge/02-TECHNICAL%20SKILLS-00A896?style=flat-square" />
+## About
+
+I’m a Computer Science & Business Systems undergraduate at **Netaji Subhash Engineering College**, focused on building backend applications and reliable APIs.
+
+My work centers on **Java, Spring Boot, Python, and SQL**, with hands-on project experience in REST API development, authentication, relational databases, and event-driven application design.
+
+- **Focus:** Backend engineering · Microservices · API design
+- **Currently exploring:** Distributed systems and scalable backend architecture
+- **Open to:** Software Engineer and Backend Developer internship opportunities
+
+## Technical toolkit
 
 <div align="center">
 
-| **Languages** | **Backend** | **Database & Messaging** | **Tools** |
-|:---:|:---:|:---:|:---:|
+| Languages | Backend & APIs | Data & Messaging | Developer tools |
+|:--:|:--:|:--:|:--:|
 | Java · Python · SQL | Spring Boot · FastAPI · Hibernate | PostgreSQL · MySQL · Kafka · Redis | Git · Maven · Docker · Postman |
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=java,python,spring,fastapi,postgres,mysql,redis,kafka,docker,git,github&theme=dark" alt="Technology stack icons" />
+<img src="https://skillicons.dev/icons?i=java,python,spring,fastapi,postgres,mysql,redis,kafka,docker,git,github&theme=dark" alt="Java, Python, Spring, FastAPI, PostgreSQL, MySQL, Redis, Kafka, Docker and Git" />
 
 </div>
 
-**Additional technologies:** Spring MVC, Spring Data JPA, Spring Security, JWT, REST APIs, Role-Based Access Control, OpenAPI, Swagger, Docker Compose.
+**Also familiar with:** Spring MVC, Spring Data JPA, Spring Security, JWT, BCrypt, Role-Based Access Control, REST APIs, OpenAPI, Swagger, Docker Compose.
 
----
-
-## <img src="https://img.shields.io/badge/03-SELECTED%20PROJECTS-FF8C42?style=flat-square" />
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 📰 [TechPulse](https://github.com/priyagupta35/techpulse)
-**Technology News Platform**
 
-A backend platform for technology news aggregation, scheduled ingestion, and secured APIs, split into independently deployable services.
+**Technology news aggregation platform**
 
-- Scheduled news ingestion and duplicate filtering
-- JWT authentication and role-based access
-- AI-assisted article summarization
+A multi-service backend for scheduled technology-news ingestion, article delivery, and AI-assisted summaries.
+
+- Scheduled ingestion and duplicate filtering
+- Secured APIs with JWT and role-based access
 - Separate ingestion and delivery services
+- AI-assisted article summarization
 
-<sub><b>JAVA 17 · SPRING BOOT · SPRING SECURITY · POSTGRESQL · MYSQL · SPRING AI · DOCKER</b></sub>
+**Stack**  
+<sub>Java 17 · Spring Boot · Spring Security · PostgreSQL · MySQL · Spring AI · Docker</sub>
 
-[Ingestion](https://github.com/priyagupta35/news-ingestion-service) · [Delivery](https://github.com/priyagupta35/news-delivery-service) · [Docker](https://github.com/priyagupta35/techpulse-docker)
+[Ingestion service](https://github.com/priyagupta35/news-ingestion-service) · [Delivery service](https://github.com/priyagupta35/news-delivery-service) · [Docker setup](https://github.com/priyagupta35/techpulse-docker)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🚚 [LogiStream](https://github.com/priyagupta35/LogiStream)
-**Logistics & Delivery Backend**
 
-An event-driven application simulating order dispatch, driver allocation, and delivery tracking.
+**Event-driven logistics application**
+
+A logistics workflow prototype covering order dispatch, driver allocation, and delivery tracking.
 
 - Kafka-based order and delivery events
-- Redis GEO for nearby driver discovery
-- PostgreSQL for persistent data
+- Redis GEO for nearby-driver discovery
+- PostgreSQL-backed persistence
 - WebSocket tracking and Prometheus metrics
 - Streamlit operations dashboard
 
-<sub><b>PYTHON · FASTAPI · KAFKA · REDIS · POSTGRESQL · DOCKER · STREAMLIT</b></sub>
+**Stack**  
+<sub>Python · FastAPI · Kafka · Redis · PostgreSQL · Docker · Streamlit</sub>
 
 </td>
 </tr>
@@ -82,46 +86,48 @@ An event-driven application simulating order dispatch, driver allocation, and de
 <td width="50%" valign="top">
 
 ### 💳 [ExpenseFlow](https://github.com/priyagupta35/ExpenseFlow)
-**Personal Finance REST API**
 
-A backend API for managing income, expenses, categories, and financial summaries.
+**Personal finance REST API**
+
+A backend service for managing income, expenses, categories, and financial summaries.
 
 - JWT authentication and BCrypt password hashing
 - User-scoped transactions and categories
 - Monthly and category-wise summaries
 - Swagger UI API documentation
 
-<sub><b>JAVA · SPRING BOOT · SPRING SECURITY · JPA · POSTGRESQL · DOCKER</b></sub>
+**Stack**  
+<sub>Java · Spring Boot · Spring Security · JPA · PostgreSQL · Docker</sub>
 
-[Live API](https://expenseflow-1-n72u.onrender.com) · [API Docs](https://expenseflow-1-n72u.onrender.com/swagger-ui/index.html)
+[Live API](https://expenseflow-1-n72u.onrender.com) · [Swagger documentation](https://expenseflow-1-n72u.onrender.com/swagger-ui/index.html)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧩 [Java DSA Practice](https://github.com/priyagupta35/java-dsa-practice)
-**Data Structures & Algorithms**
 
-Java practice implementations focused on strengthening problem-solving fundamentals.
+**Problem-solving fundamentals**
+
+A collection of Java implementations for practicing core data structures and algorithms.
 
 - Arrays and strings
 - Recursion and linked lists
 - Binary search
 - Stacks and queues
 
-<sub><b>JAVA · DATA STRUCTURES · ALGORITHMS</b></sub>
+**Stack**  
+<sub>Java · Data Structures · Algorithms</sub>
 
 </td>
 </tr>
 </table>
 
----
-
-## <img src="https://img.shields.io/badge/04-GITHUB%20OVERVIEW-3B82F6?style=flat-square" />
+## GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=priyagupta35&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyagupta35&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=priyagupta35&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyagupta35&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
 <img src="https://streak-stats.demolab.com?user=priyagupta35&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
@@ -129,16 +135,16 @@ Java practice implementations focused on strengthening problem-solving fundament
 
 ---
 
-## <img src="https://img.shields.io/badge/05-LET'S%20CONNECT-EC4899?style=flat-square" />
-
 <div align="center">
 
-**Interested in building reliable backend systems and learning from real-world engineering teams.**
+### Let’s connect
 
-<a href="https://www.linkedin.com/in/priya-gupta35">LinkedIn</a> &nbsp; • &nbsp;
-<a href="mailto:priyaguptaindia56@gmail.com">Email</a> &nbsp; • &nbsp;
+**Interested in building useful software, solving engineering problems, and growing with a collaborative team.**
+
+<a href="https://www.linkedin.com/in/priya-gupta35">LinkedIn</a> &nbsp; · &nbsp;
+<a href="mailto:priyaguptaindia56@gmail.com">Email</a> &nbsp; · &nbsp;
 <a href="https://github.com/priyagupta35">GitHub</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776A8&height=105&section=footer" width="100%" alt="" />
 
 </div>
