@@ -58,85 +58,68 @@ I build with **Java, Spring Boot, Python, and SQL**. From designing REST endpoin
 
 ## Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <sub> A few things I’ve designed, built, and explored — from backend services to event-driven workflows. </sub>
+</p>
 
-### 📰 [TechPulse](https://github.com/priyagupta35/techpulse)
-
+### 01 · 📰 [TechPulse](https://github.com/priyagupta35/techpulse)
 **Technology news aggregation platform**
 
-A multi-service backend for scheduled technology-news ingestion, article delivery, and AI-assisted summaries.
+A multi-service backend that brings together scheduled technology-news ingestion, article delivery, and AI-assisted summaries.
 
-- Scheduled ingestion and duplicate filtering
-- Secured APIs with JWT and role-based access
-- Separate ingestion and delivery services
-- AI-assisted article summarization
+- **Ingestion pipeline** — scheduled fetching, parsing, and duplicate filtering.
+- **Secure delivery** — REST endpoints protected with JWT and role-based access.
+- **Service separation** — independent ingestion and delivery services.
+- **AI integration** — article summarization support.
 
-**Stack**  
-<sub>Java 17 · Spring Boot · Spring Security · PostgreSQL · MySQL · Spring AI · Docker</sub>
+<sub>JAVA 17　·　SPRING BOOT　·　SPRING SECURITY　·　POSTGRESQL　·　MYSQL　·　SPRING AI　·　DOCKER</sub>
 
-[Ingestion service](https://github.com/priyagupta35/news-ingestion-service) · [Delivery service](https://github.com/priyagupta35/news-delivery-service) · [Docker setup](https://github.com/priyagupta35/techpulse-docker)
+[Main repository](https://github.com/priyagupta35/techpulse)　·　[Ingestion service](https://github.com/priyagupta35/news-ingestion-service)　·　[Delivery service](https://github.com/priyagupta35/news-delivery-service)　·　[Docker setup](https://github.com/priyagupta35/techpulse-docker)
 
-</td>
-<td width="50%" valign="top">
+---
 
-### 🚚 [LogiStream](https://github.com/priyagupta35/LogiStream)
-
+### 02 · 🚚 [LogiStream](https://github.com/priyagupta35/LogiStream)
 **Event-driven logistics application**
 
-A logistics workflow prototype covering order dispatch, driver allocation, and delivery tracking.
+A logistics workflow prototype covering order dispatch, driver allocation, and delivery tracking through connected services.
 
-- Kafka-based order and delivery events
-- Redis GEO for nearby-driver discovery
-- PostgreSQL-backed persistence
-- WebSocket tracking and Prometheus metrics
-- Streamlit operations dashboard
+- **Event streaming** — Kafka-based order and delivery events.
+- **Driver discovery** — Redis GEO for nearby-driver lookup.
+- **Live visibility** — WebSocket tracking with Prometheus metrics.
+- **Operations view** — Streamlit dashboard for monitoring workflows.
 
-**Stack**  
-<sub>Python · FastAPI · Kafka · Redis · PostgreSQL · Docker · Streamlit</sub>
+<sub>PYTHON　·　FASTAPI　·　KAFKA　·　REDIS　·　POSTGRESQL　·　DOCKER　·　STREAMLIT</sub>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+[Explore LogiStream](https://github.com/priyagupta35/LogiStream)
 
-### 💳 [ExpenseFlow](https://github.com/priyagupta35/ExpenseFlow)
+---
 
+### 03 · 💳 [ExpenseFlow](https://github.com/priyagupta35/ExpenseFlow)
 **Personal finance REST API**
 
-A backend service for managing income, expenses, categories, and financial summaries.
+A backend service for managing income, expenses, categories, and financial summaries with authenticated, user-scoped access.
 
-- JWT authentication and BCrypt password hashing
-- User-scoped transactions and categories
-- Monthly and category-wise summaries
-- Swagger UI API documentation
+- **Authentication** — JWT-based sessions and BCrypt password hashing.
+- **Data isolation** — user-scoped transactions and categories.
+- **Insights** — monthly and category-wise summaries.
+- **API usability** — interactive Swagger UI documentation.
 
-**Stack**  
-<sub>Java · Spring Boot · Spring Security · JPA · PostgreSQL · Docker</sub>
+<sub>JAVA　·　SPRING BOOT　·　SPRING SECURITY　·　JPA　·　POSTGRESQL　·　DOCKER</sub>
 
-[Live API](https://expenseflow-1-n72u.onrender.com) · [Swagger documentation](https://expenseflow-1-n72u.onrender.com/swagger-ui/index.html)
+[Source code](https://github.com/priyagupta35/ExpenseFlow)　·　[Live API](https://expenseflow-1-n72u.onrender.com)　·　[Swagger documentation](https://expenseflow-1-n72u.onrender.com/swagger-ui/index.html)
 
-</td>
-<td width="50%" valign="top">
+---
 
-### 🧩 [Java DSA Practice](https://github.com/priyagupta35/java-dsa-practice)
-
+### 04 · 🧩 [Java DSA Practice](https://github.com/priyagupta35/java-dsa-practice)
 **Problem-solving fundamentals**
 
-A collection of Java implementations for practicing core data structures and algorithms.
+A growing collection of Java implementations focused on strengthening core data structures and algorithmic thinking.
 
-- Arrays and strings
-- Recursion and linked lists
-- Binary search
-- Stacks and queues
+Arrays and strings　·　Recursion　·　Linked lists　·　Binary search　·　Stacks and queues
 
-**Stack**  
-<sub>Java · Data Structures · Algorithms</sub>
+<sub>JAVA　·　DATA STRUCTURES　·　ALGORITHMS</sub>
 
-</td>
-</tr>
-</table>
+[View the repository](https://github.com/priyagupta35/java-dsa-practice)
 
 ## GitHub activity
 
