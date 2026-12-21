@@ -26,31 +26,17 @@ Hey! I’m a **Computer Science & Business Systems undergraduate at Netaji Subha
 
 I build with **Java, Spring Boot, Python, and SQL**. From designing REST endpoints and securing user access to experimenting with event-driven workflows, I’m interested in understanding not just *how* software works, but *why* it works well.
 
-<table>
-<tr>
-<td width="33%" align="center">
+<div align="center">
 
-🛠️ **BUILD**
+🛠️ **BUILD** — Backend services · REST APIs · Clean code
 
-<br/>Backend services<br/>REST APIs<br/>Clean code
+🧠 **EXPLORE** — Microservices · Distributed systems · System design
 
-</td>
-<td width="33%" align="center">
+🌱 **GROW** — Learn by building · Solve real problems · Keep improving
 
-🧠 **EXPLORE**
+</div>
 
-<br/>Microservices<br/>Distributed systems<br/>System design
-
-</td>
-<td width="33%" align="center">
-
-🌱 **GROW**
-
-<br/>Learn by building<br/>Solve real problems<br/>Improve every iteration
-
-</td>
-</tr>
-</table>
+> *Curiosity starts the build. Consistency makes it better.*
 
 <sub>Currently looking for opportunities to contribute, learn, and grow as a Software Engineer / Backend Developer intern.</sub>
 
