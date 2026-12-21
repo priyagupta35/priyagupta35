@@ -11,7 +11,7 @@ Netaji Subhash Engineering College, Kolkata
 
 I build backend applications and APIs, with an interest in microservices, event-driven systems, database design, and reliable service communication.
 
-[LinkedIn](https://www.linkedin.com/in/priya-gupta35) · [Portfolio](https://priyagupta35.github.io) · [Email](mailto:priyaguptaindia56@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/priya-gupta35) · [Email](mailto:priyaguptaindia56@gmail.com)
 
 </div>
 
