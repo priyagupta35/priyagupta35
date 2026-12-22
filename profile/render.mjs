@@ -272,7 +272,7 @@ async function readAvatarGrid() {
   return grid;
 }
 
-const avatarGrid = await readAvatarGrid();
+const avatarGrid = config.avatar ? await readAvatarGrid() : null;
 
 function svgShell({ width, height, title, css, body, p, fontCss }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${esc(title)}">
@@ -300,49 +300,18 @@ function sampleBadge(x, y, p) {
   </g>`;
 }
 
-// 1. HEADER CARD (1280 x 420)
+// 1. HEADER CARD (1280 x 360 clean centered, or 1280 x 420 with avatar)
 async function renderHeader(mode) {
   const p = config.palette[mode];
-  const W = 1280, H = 420;
-  const textContent = `${config.headerName} ${config.role} ${config.location} @${config.username}`;
+  const hasAvatar = Boolean(avatarGrid);
+  const W = 1280;
+  const H = hasAvatar ? 420 : 368;
+  const textContent = `${config.headerName} ${config.fullName} ${config.role} ${config.location} ~/${config.username} @${config.username} B.Tech CSBS '27`;
   const fontCss = await buildFontFaceCss(textContent);
 
-  // Left: 40x40 avatar grid
-  const avSize = 40;
-  const avCell = 6.2;
-  const avGap = 2.0;
-  const avStep = avCell + avGap;
-  const avX0 = 56;
-  const avY0 = Math.round((H - (avSize * avStep - avGap)) / 2);
-
-  let avatarRects = '';
-  for (let r = 0; r < avSize; r++) {
-    for (let c = 0; c < avSize; c++) {
-      const norm = avatarGrid[r][c]; // 0 = dark, 1 = bright
-      // Softly drop outer corners so it feels like a clean portrait badge
-      const dx = (c - 19.5) / 20.5;
-      const dy = (r - 19.5) / 20.5;
-      const dist = Math.sqrt(dx * dx + dy * dy);
-      if (dist > 1.28) continue;
-
-      // In light mode: darker pixels = darker/stronger red squares (higher index).
-      // In dark mode: brighter face pixels = brighter glowing red squares (flipped shade!).
-      const shadeIdx = mode === 'light'
-        ? Math.min(6, Math.max(0, Math.round((1 - norm) * 6)))
-        : Math.min(6, Math.max(0, Math.round(norm * 6)));
-
-      const fill = p.avatarShades[shadeIdx];
-      const delay = ((r + c) / 80 * 1.4).toFixed(3);
-      const x = (avX0 + c * avStep).toFixed(1);
-      const y = (avY0 + r * avStep).toFixed(1);
-      avatarRects += `<rect class="av" x="${x}" y="${y}" width="${avCell}" height="${avCell}" rx="1.6" fill="${fill}" style="animation-delay:${delay}s"/>`;
-    }
-  }
-
-  // Right: 5x7 pixel font name on a contribution grid
   const name = config.headerName.toUpperCase().slice(0, 8);
   const nameCols = name.length * 6 - 1;
-  const gridCols = Math.max(nameCols + 4, 33);
+  const gridCols = hasAvatar ? Math.max(nameCols + 4, 33) : Math.max(nameCols + 10, 41);
   const gridRows = 9;
   const colOff = Math.floor((gridCols - nameCols) / 2);
   const rowOff = 1;
@@ -360,12 +329,12 @@ async function renderHeader(mode) {
   }
 
   const rand = seededRand(42);
-  const cell = 17.5;
-  const gap = 4.2;
+  const cell = hasAvatar ? 17.5 : 18.2;
+  const gap = 4.4;
   const step = cell + gap;
   const gridW = gridCols * step - gap;
-  const gx0 = 446 + Math.round((780 - gridW) / 2);
-  const gy0 = 78;
+  const gx0 = hasAvatar ? 446 + Math.round((780 - gridW) / 2) : Math.round((W - gridW) / 2);
+  const gy0 = hasAvatar ? 78 : 66;
 
   let nameRects = '';
   for (let c = 0; c < gridCols; c++) {
@@ -374,17 +343,47 @@ async function renderHeader(mode) {
       const lit = isLetter.has(key);
       const x = (gx0 + c * step).toFixed(1);
       const y = (gy0 + r * step).toFixed(1);
-      const baseLvl = Math.floor(rand() * 3);
+      const baseLvl = Math.floor(rand() * 2);
       const baseFill = p.squares[baseLvl];
       const litFill = mode === 'dark' ? p.squares[4] : p.squares[3];
-      const delay = (0.35 + (c / gridCols) * 1.1 + r * 0.03).toFixed(3);
+      const delay = (0.25 + (c / gridCols) * 1.15 + r * 0.025).toFixed(3);
       if (lit) {
-        nameRects += `<rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3.5" fill="${baseFill}"/>`;
-        nameRects += `<rect class="px-on" x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3.5" fill="${litFill}" style="animation-delay:${delay}s"/>`;
+        nameRects += `<rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3.8" fill="${baseFill}"/>`;
+        nameRects += `<rect class="px-on" x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3.8" fill="${litFill}" style="animation-delay:${delay}s"/>`;
       } else {
-        nameRects += `<rect class="px-bg" x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3.5" fill="${baseFill}" style="animation-delay:${(rand() * 0.4).toFixed(3)}s"/>`;
+        nameRects += `<rect class="px-bg" x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3.8" fill="${baseFill}" style="animation-delay:${(rand() * 0.35).toFixed(3)}s"/>`;
       }
     }
+  }
+
+  let avatarBlock = '';
+  if (hasAvatar) {
+    const avSize = 40;
+    const avCell = 6.2;
+    const avGap = 2.0;
+    const avStep = avCell + avGap;
+    const avX0 = 56;
+    const avY0 = Math.round((H - (avSize * avStep - avGap)) / 2);
+    let avatarRects = '';
+    for (let r = 0; r < avSize; r++) {
+      for (let c = 0; c < avSize; c++) {
+        const norm = avatarGrid[r][c];
+        const dx = (c - 19.5) / 20.5;
+        const dy = (r - 19.5) / 20.5;
+        if (Math.sqrt(dx * dx + dy * dy) > 1.28) continue;
+        const shadeIdx = mode === 'light'
+          ? Math.min(6, Math.max(0, Math.round((1 - norm) * 6)))
+          : Math.min(6, Math.max(0, Math.round(norm * 6)));
+        const fill = p.avatarShades[shadeIdx];
+        const delay = ((r + c) / 80 * 1.4).toFixed(3);
+        const x = (avX0 + c * avStep).toFixed(1);
+        const y = (avY0 + r * avStep).toFixed(1);
+        avatarRects += `<rect class="av" x="${x}" y="${y}" width="${avCell}" height="${avCell}" rx="1.6" fill="${fill}" style="animation-delay:${delay}s"/>`;
+      }
+    }
+    avatarBlock = `
+      <rect x="${avX0 - 10}" y="${avY0 - 10}" width="${avSize * avStep - avGap + 20}" height="${avSize * avStep - avGap + 20}" rx="12" fill="none" stroke="${p.border}" stroke-width="1"/>
+      <g>${avatarRects}</g>`;
   }
 
   const css = `
@@ -410,9 +409,9 @@ async function renderHeader(mode) {
       animation: pxDim 12s ease-in-out infinite;
     }
     @keyframes pxDim {
-      0%, 4% { opacity: 0.9; }
-      18%, 85% { opacity: 0.45; }
-      96%, 100% { opacity: 0.9; }
+      0%, 4% { opacity: 0.95; }
+      18%, 85% { opacity: 0.52; }
+      96%, 100% { opacity: 0.95; }
     }
     .sweep {
       opacity: 0;
@@ -420,43 +419,28 @@ async function renderHeader(mode) {
     }
     @keyframes sweepMove {
       0%, 24% { transform: translateX(-260px); opacity: 0; }
-      28% { opacity: 0.28; }
-      46% { transform: translateX(880px); opacity: 0; }
-      100% { transform: translateX(880px); opacity: 0; }
+      28% { opacity: 0.24; }
+      46% { transform: translateX(${gridW + 220}px); opacity: 0; }
+      100% { transform: translateX(${gridW + 220}px); opacity: 0; }
     }
     .meta {
       animation: metaFade 12s ease-out infinite;
     }
     @keyframes metaFade {
-      0%, 10% { opacity: 0; transform: translateY(8px); }
+      0%, 10% { opacity: 0; transform: translateY(6px); }
       22%, 86% { opacity: 1; transform: translateY(0); }
-      96%, 100% { opacity: 0; transform: translateY(8px); }
+      96%, 100% { opacity: 0; transform: translateY(6px); }
     }
   `;
 
-  const body = `
-    <defs>
-      <clipPath id="gridClip">
-        <rect x="${gx0 - 4}" y="${gy0 - 4}" width="${gridW + 8}" height="${gridRows * step + 4}" rx="8"/>
-      </clipPath>
-      <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0%" stop-color="${p.card}" stop-opacity="0"/>
-        <stop offset="50%" stop-color="#FFFFFF" stop-opacity="${mode === 'dark' ? '0.65' : '0.85'}"/>
-        <stop offset="100%" stop-color="${p.card}" stop-opacity="0"/>
-      </linearGradient>
-    </defs>
+  const topChrome = hasAvatar ? '' : `
+    <text x="48" y="38" font-size="13" font-weight="400" fill="${p.muted}">~/${esc(config.username)}</text>
+    <circle cx="${W - 156}" cy="33.5" r="4" fill="${p.squares[mode === 'dark' ? 4 : 3]}"/>
+    <text x="${W - 144}" y="38" font-size="12.5" font-weight="400" fill="${p.muted}">@${esc(config.username)}</text>
+    <line x1="48" y1="50" x2="${W - 48}" y2="50" stroke="${p.border}" stroke-width="1"/>
+  `;
 
-    <!-- Portrait frame -->
-    <rect x="${avX0 - 10}" y="${avY0 - 10}" width="${avSize * avStep - avGap + 20}" height="${avSize * avStep - avGap + 20}" rx="12" fill="none" stroke="${p.border}" stroke-width="1"/>
-    <g>${avatarRects}</g>
-
-    <!-- Pixel name grid -->
-    <g>${nameRects}</g>
-    <g clip-path="url(#gridClip)">
-      <rect class="sweep" x="${gx0}" y="${gy0 - 10}" width="180" height="${gridRows * step + 20}" fill="url(#sheen)"/>
-    </g>
-
-    <!-- Role & Location -->
+  const metaBlock = hasAvatar ? `
     <g class="meta">
       <line x1="${gx0}" y1="296" x2="${gx0 + gridW}" y2="296" stroke="${p.border}" stroke-width="1.2"/>
       <text x="${gx0}" y="330" font-size="18" font-weight="700" fill="${p.text}">${esc(config.role)}</text>
@@ -467,6 +451,36 @@ async function renderHeader(mode) {
       <rect x="${gx0 + gridW - 28}" y="346" width="12" height="12" rx="2.5" fill="${p.squares[3]}"/>
       <rect x="${gx0 + gridW - 12}" y="346" width="12" height="12" rx="2.5" fill="${p.squares[4]}"/>
     </g>
+  ` : `
+    <g class="meta">
+      <line x1="${W / 2 - 360}" y1="286" x2="${W / 2 + 360}" y2="286" stroke="${p.border}" stroke-width="1"/>
+      <text x="${W / 2}" y="318" text-anchor="middle" font-size="18" font-weight="700" fill="${p.text}">${esc(config.role)}</text>
+      <text x="${W / 2}" y="344" text-anchor="middle" font-size="13.5" font-weight="400" fill="${p.muted}">${esc(config.location)}  ·  B.Tech CSBS '27  ·  @${esc(config.username)}</text>
+    </g>
+  `;
+
+  const body = `
+    <defs>
+      <clipPath id="gridClip">
+        <rect x="${gx0 - 4}" y="${gy0 - 4}" width="${gridW + 8}" height="${gridRows * step + 4}" rx="8"/>
+      </clipPath>
+      <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="${p.card}" stop-opacity="0"/>
+        <stop offset="50%" stop-color="#FFFFFF" stop-opacity="${mode === 'dark' ? '0.6' : '0.85'}"/>
+        <stop offset="100%" stop-color="${p.card}" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+
+    ${topChrome}
+    ${avatarBlock}
+
+    <!-- Pixel name grid -->
+    <g>${nameRects}</g>
+    <g clip-path="url(#gridClip)">
+      <rect class="sweep" x="${gx0}" y="${gy0 - 10}" width="180" height="${gridRows * step + 20}" fill="url(#sheen)"/>
+    </g>
+
+    ${metaBlock}
   `;
 
   return svgShell({ width: W, height: H, title: `${config.fullName} — GitHub Profile`, css, body, p, fontCss });

@@ -91,7 +91,7 @@ const langMap = new Map();
 for (const repo of user.repositories.nodes) {
   for (const edge of repo.languages?.edges || []) {
     const name = edge.node.name;
-    const prev = langMap.get(name) || { name, size: 0, color: edge.node.color || '#2E8BFF' };
+    const prev = langMap.get(name) || { name, size: 0, color: edge.node.color || '#26A641' };
     prev.size += edge.size;
     langMap.set(name, prev);
   }

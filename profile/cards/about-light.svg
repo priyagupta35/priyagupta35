@@ -28,43 +28,43 @@
       .sweep { opacity: 0 !important; }
     }
   </style>
-  <rect x="0.75" y="0.75" width="1278.5" height="342.5" rx="16" fill="#F4F8FC" stroke="#D3E1F0" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="342.5" rx="16" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
   
-    <text x="48" y="46" font-size="13" font-weight="700" fill="#4E6580" letter-spacing="2">ABOUT</text>
-    <text x="128" y="46" font-size="14" font-weight="400" fill="#2474E5">$ git log --graph --oneline</text>
-    <line x1="48" y1="66" x2="1232" y2="66" stroke="#D3E1F0" stroke-width="1"/>
-    <line class="branch" x1="71" y1="106" x2="71" y2="268" stroke="#6BA8EE" stroke-width="3" stroke-linecap="round"/>
+    <text x="48" y="46" font-size="13" font-weight="700" fill="#59636E" letter-spacing="2">ABOUT</text>
+    <text x="128" y="46" font-size="14" font-weight="400" fill="#2DA44E">$ git log --graph --oneline</text>
+    <line x1="48" y1="66" x2="1232" y2="66" stroke="#D0D7DE" stroke-width="1"/>
+    <line class="branch" x1="71" y1="106" x2="71" y2="268" stroke="#4AC26B" stroke-width="3" stroke-linecap="round"/>
     
       <g class="c-row" style="animation-delay:0.35s">
-        <rect x="64" y="99" width="14" height="14" rx="3.5" fill="#0B4196" stroke="#F4F8FC" stroke-width="2"/>
-        <text x="102" y="111" font-size="14" font-weight="700" fill="#2474E5">bd2ea93</text>
-        <text x="192" y="111" font-size="14" font-weight="700" fill="#2474E5">(HEAD -> main)</text>
-        <text x="330" y="111" font-size="15" font-weight="400" fill="#0C1B2E">feat: building event-driven backends with Kafka, FastAPI &amp; Redis GEO</text>
-        <text x="1224" y="111" text-anchor="end" font-size="13" font-weight="400" fill="#4E6580">2026-12</text>
+        <rect x="64" y="99" width="14" height="14" rx="3.5" fill="#116329" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="102" y="111" font-size="14" font-weight="700" fill="#2DA44E">bd2ea93</text>
+        <text x="192" y="111" font-size="14" font-weight="700" fill="#2DA44E">(HEAD -> main)</text>
+        <text x="330" y="111" font-size="15" font-weight="400" fill="#1F2328">feat: building event-driven backends with Kafka, FastAPI &amp; Redis GEO</text>
+        <text x="1224" y="111" text-anchor="end" font-size="13" font-weight="400" fill="#59636E">2026-12</text>
       </g>
     
       <g class="c-row" style="animation-delay:0.70s">
-        <rect x="64" y="153" width="14" height="14" rx="3.5" fill="#2474E5" stroke="#F4F8FC" stroke-width="2"/>
-        <text x="102" y="165" font-size="14" font-weight="700" fill="#2474E5">5eb8268</text>
+        <rect x="64" y="153" width="14" height="14" rx="3.5" fill="#2DA44E" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="102" y="165" font-size="14" font-weight="700" fill="#2DA44E">5eb8268</text>
         
-        <text x="192" y="165" font-size="15" font-weight="400" fill="#0C1B2E">docs: exploring distributed systems, microservices &amp; system design</text>
-        <text x="1224" y="165" text-anchor="end" font-size="13" font-weight="400" fill="#4E6580">2026-10</text>
+        <text x="192" y="165" font-size="15" font-weight="400" fill="#1F2328">docs: exploring distributed systems, microservices &amp; system design</text>
+        <text x="1224" y="165" text-anchor="end" font-size="13" font-weight="400" fill="#59636E">2026-10</text>
       </g>
     
       <g class="c-row" style="animation-delay:1.05s">
-        <rect x="64" y="207" width="14" height="14" rx="3.5" fill="#2474E5" stroke="#F4F8FC" stroke-width="2"/>
-        <text x="102" y="219" font-size="14" font-weight="700" fill="#2474E5">fca1162</text>
+        <rect x="64" y="207" width="14" height="14" rx="3.5" fill="#2DA44E" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="102" y="219" font-size="14" font-weight="700" fill="#2DA44E">fca1162</text>
         
-        <text x="192" y="219" font-size="15" font-weight="400" fill="#0C1B2E">chore: shipped TechPulse news platform &amp; ExpenseFlow REST API</text>
-        <text x="1224" y="219" text-anchor="end" font-size="13" font-weight="400" fill="#4E6580">2026-08</text>
+        <text x="192" y="219" font-size="15" font-weight="400" fill="#1F2328">chore: shipped TechPulse news platform &amp; ExpenseFlow REST API</text>
+        <text x="1224" y="219" text-anchor="end" font-size="13" font-weight="400" fill="#59636E">2026-08</text>
       </g>
     
       <g class="c-row" style="animation-delay:1.40s">
-        <rect x="64" y="261" width="14" height="14" rx="3.5" fill="#2474E5" stroke="#F4F8FC" stroke-width="2"/>
-        <text x="102" y="273" font-size="14" font-weight="700" fill="#2474E5">1957e56</text>
+        <rect x="64" y="261" width="14" height="14" rx="3.5" fill="#2DA44E" stroke="#FFFFFF" stroke-width="2"/>
+        <text x="102" y="273" font-size="14" font-weight="700" fill="#2DA44E">1957e56</text>
         
-        <text x="192" y="273" font-size="15" font-weight="400" fill="#0C1B2E">init: started B.Tech CSBS at NSEC Kolkata (Java, SQL &amp; DSA)</text>
-        <text x="1224" y="273" text-anchor="end" font-size="13" font-weight="400" fill="#4E6580">2023-08</text>
+        <text x="192" y="273" font-size="15" font-weight="400" fill="#1F2328">init: started B.Tech CSBS at NSEC Kolkata (Java, SQL &amp; DSA)</text>
+        <text x="1224" y="273" text-anchor="end" font-size="13" font-weight="400" fill="#59636E">2023-08</text>
       </g>
     
   

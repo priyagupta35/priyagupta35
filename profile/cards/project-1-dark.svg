@@ -16,25 +16,25 @@
       .sweep { opacity: 0 !important; }
     }
   </style>
-  <rect x="0.75" y="0.75" width="628.5" height="193.5" rx="16" fill="#0B111A" stroke="#1B2A3E" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="628.5" height="193.5" rx="16" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
   
     <g class="p-in">
-      <rect x="32" y="34" width="14" height="14" rx="3.5" fill="#7CC4FF"/>
-      <text x="56" y="47" font-size="19" font-weight="700" fill="#EDF4FC">LogiStream</text>
-      <text x="598" y="47" text-anchor="end" font-size="16" font-weight="700" fill="#7CC4FF">→</text>
-      <text x="32" y="90" font-size="13.5" font-weight="400" fill="#829AB1">Event-driven logistics engine with Kafka workflows,</text><text x="32" y="113" font-size="13.5" font-weight="400" fill="#829AB1">Redis GEO driver discovery, and WebSockets.</text>
+      <rect x="32" y="34" width="14" height="14" rx="3.5" fill="#39D353"/>
+      <text x="56" y="47" font-size="19" font-weight="700" fill="#E6EDF3">LogiStream</text>
+      <text x="598" y="47" text-anchor="end" font-size="16" font-weight="700" fill="#39D353">→</text>
+      <text x="32" y="90" font-size="13.5" font-weight="400" fill="#8B949E">Event-driven logistics engine with Kafka workflows,</text><text x="32" y="113" font-size="13.5" font-weight="400" fill="#8B949E">Redis GEO driver discovery, and WebSockets.</text>
       
-      <rect x="32" y="144" width="79.39999999999999" height="26" rx="7" fill="#101B2B" stroke="#1B2A3E" stroke-width="1"/>
-      <text x="71.69999999999999" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#EDF4FC">FastAPI</text>
+      <rect x="32" y="144" width="79.39999999999999" height="26" rx="7" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+      <text x="71.69999999999999" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#E6EDF3">FastAPI</text>
     
-      <rect x="119.39999999999999" y="144" width="63" height="26" rx="7" fill="#101B2B" stroke="#1B2A3E" stroke-width="1"/>
-      <text x="150.89999999999998" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#EDF4FC">Kafka</text>
+      <rect x="119.39999999999999" y="144" width="63" height="26" rx="7" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+      <text x="150.89999999999998" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#E6EDF3">Kafka</text>
     
-      <rect x="190.39999999999998" y="144" width="95.8" height="26" rx="7" fill="#101B2B" stroke="#1B2A3E" stroke-width="1"/>
-      <text x="238.29999999999998" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#EDF4FC">Redis GEO</text>
+      <rect x="190.39999999999998" y="144" width="95.8" height="26" rx="7" fill="#161B22" stroke="#21262D" stroke-width="1"/>
+      <text x="238.29999999999998" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#E6EDF3">Redis GEO</text>
     
       <circle cx="536" cy="157" r="5.5" fill="#3572A5"/>
-      <text x="548" y="161" font-size="12.5" font-weight="700" fill="#829AB1">Python</text>
+      <text x="548" y="161" font-size="12.5" font-weight="700" fill="#8B949E">Python</text>
     </g>
   
 </svg>

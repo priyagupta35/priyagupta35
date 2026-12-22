@@ -4,29 +4,23 @@
   "fullName": "Priya Gupta",
   "role": "Backend Software Engineer · Java, Spring Boot, Python & Kafka",
   "location": "Kolkata, India",
-  "avatar": "profile/avatar.jpg",
-  "avatarCrop": {
-    "left": 0.38,
-    "top": 0.26,
-    "width": 0.32,
-    "height": 0.37
-  },
+  "avatar": null,
   "palette": {
     "light": {
-      "card": "#F4F8FC",
-      "border": "#D3E1F0",
-      "text": "#0C1B2E",
-      "muted": "#4E6580",
-      "squares": ["#E3ECF5", "#B6D4F5", "#6BA8EE", "#2474E5", "#0B4196"],
-      "avatarShades": ["#F4F8FC", "#D4E6FA", "#A1C7F5", "#649FED", "#2474E5", "#134FA8", "#0A2A60"]
+      "card": "#FFFFFF",
+      "border": "#D0D7DE",
+      "text": "#1F2328",
+      "muted": "#59636E",
+      "squares": ["#EFF2F5", "#ACEEBB", "#4AC26B", "#2DA44E", "#116329"],
+      "avatarShades": ["#FFFFFF", "#DAFBEC", "#ACEEBB", "#4AC26B", "#2DA44E", "#1A7F37", "#116329"]
     },
     "dark": {
-      "card": "#0B111A",
-      "border": "#1B2A3E",
-      "text": "#EDF4FC",
-      "muted": "#829AB1",
-      "squares": ["#101B2B", "#12345C", "#1D5DA8", "#2E8BFF", "#7CC4FF"],
-      "avatarShades": ["#101B2B", "#142B47", "#1B4470", "#2161A6", "#2E8BFF", "#63B0FF", "#B5DCFF"]
+      "card": "#0D1117",
+      "border": "#21262D",
+      "text": "#E6EDF3",
+      "muted": "#8B949E",
+      "squares": ["#161B22", "#0E4429", "#006D32", "#26A641", "#39D353"],
+      "avatarShades": ["#161B22", "#0B321F", "#0E4429", "#006D32", "#26A641", "#39D353", "#7EE787"]
     }
   },
   "about": [
