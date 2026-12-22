@@ -16,25 +16,25 @@
       .sweep { opacity: 0 !important; }
     }
   </style>
-  <rect x="0.75" y="0.75" width="628.5" height="193.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="628.5" height="193.5" rx="16" fill="#0B111A" stroke="#1B2A3E" stroke-width="1.5"/>
   
     <g class="p-in">
-      <rect x="32" y="34" width="14" height="14" rx="3.5" fill="#FF5A5E"/>
-      <text x="56" y="47" font-size="19" font-weight="700" fill="#FBF3EC">java-dsa-practice</text>
-      <text x="598" y="47" text-anchor="end" font-size="16" font-weight="700" fill="#FF5A5E">→</text>
-      <text x="32" y="90" font-size="13.5" font-weight="400" fill="#A98F8B">Hands-on collection of data structures and algorithms</text><text x="32" y="113" font-size="13.5" font-weight="400" fill="#A98F8B">implementations in Java.</text>
+      <rect x="32" y="34" width="14" height="14" rx="3.5" fill="#7CC4FF"/>
+      <text x="56" y="47" font-size="19" font-weight="700" fill="#EDF4FC">java-dsa-practice</text>
+      <text x="598" y="47" text-anchor="end" font-size="16" font-weight="700" fill="#7CC4FF">→</text>
+      <text x="32" y="90" font-size="13.5" font-weight="400" fill="#829AB1">Hands-on collection of data structures and algorithms</text><text x="32" y="113" font-size="13.5" font-weight="400" fill="#829AB1">implementations in Java.</text>
       
-      <rect x="32" y="144" width="58" height="26" rx="7" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-      <text x="61" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FBF3EC">DSA</text>
+      <rect x="32" y="144" width="58" height="26" rx="7" fill="#101B2B" stroke="#1B2A3E" stroke-width="1"/>
+      <text x="61" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#EDF4FC">DSA</text>
     
-      <rect x="98" y="144" width="104" height="26" rx="7" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-      <text x="150" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FBF3EC">Algorithms</text>
+      <rect x="98" y="144" width="104" height="26" rx="7" fill="#101B2B" stroke="#1B2A3E" stroke-width="1"/>
+      <text x="150" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#EDF4FC">Algorithms</text>
     
-      <rect x="210" y="144" width="58" height="26" rx="7" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-      <text x="239" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FBF3EC">Java</text>
+      <rect x="210" y="144" width="58" height="26" rx="7" fill="#101B2B" stroke="#1B2A3E" stroke-width="1"/>
+      <text x="239" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#EDF4FC">Java</text>
     
       <circle cx="536" cy="157" r="5.5" fill="#B07219"/>
-      <text x="548" y="161" font-size="12.5" font-weight="700" fill="#A98F8B">Java</text>
+      <text x="548" y="161" font-size="12.5" font-weight="700" fill="#829AB1">Java</text>
     </g>
   
 </svg>

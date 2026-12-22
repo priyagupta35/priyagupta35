@@ -16,10 +16,10 @@
       .sweep { opacity: 0 !important; }
     }
   </style>
-  <rect x="0.75" y="0.75" width="1278.5" height="70.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="70.5" rx="16" fill="#F4F8FC" stroke="#D3E1F0" stroke-width="1.5"/>
   
-    <text x="44" y="42" font-size="13" font-weight="700" fill="#7A5E5A" letter-spacing="2">PROJECTS</text>
-    <text x="150" y="42" font-size="13.5" font-weight="400" fill="#7A5E5A">Selected repositories · click any card to open</text>
-    <rect x="1182" y="30" width="12" height="12" rx="3" fill="#F7C6BF" class="pd" style="animation-delay:0.00s"/><rect x="1200" y="30" width="12" height="12" rx="3" fill="#F08A80" class="pd" style="animation-delay:0.12s"/><rect x="1218" y="30" width="12" height="12" rx="3" fill="#E1141A" class="pd" style="animation-delay:0.24s"/><rect x="1236" y="30" width="12" height="12" rx="3" fill="#9A0B10" class="pd" style="animation-delay:0.36s"/>
+    <text x="44" y="42" font-size="13" font-weight="700" fill="#4E6580" letter-spacing="2">PROJECTS</text>
+    <text x="150" y="42" font-size="13.5" font-weight="400" fill="#4E6580">Selected repositories · click any card to open</text>
+    <rect x="1182" y="30" width="12" height="12" rx="3" fill="#B6D4F5" class="pd" style="animation-delay:0.00s"/><rect x="1200" y="30" width="12" height="12" rx="3" fill="#6BA8EE" class="pd" style="animation-delay:0.12s"/><rect x="1218" y="30" width="12" height="12" rx="3" fill="#2474E5" class="pd" style="animation-delay:0.24s"/><rect x="1236" y="30" width="12" height="12" rx="3" fill="#0B4196" class="pd" style="animation-delay:0.36s"/>
   
 </svg>

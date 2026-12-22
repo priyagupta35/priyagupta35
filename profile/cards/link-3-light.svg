@@ -16,13 +16,13 @@
       .sweep { opacity: 0 !important; }
     }
   </style>
-  <rect x="0.75" y="0.75" width="298.5" height="86.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="298.5" height="86.5" rx="16" fill="#F4F8FC" stroke="#D3E1F0" stroke-width="1.5"/>
   
     <g class="lk">
-      <rect x="16" y="21" width="46" height="46" rx="10" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-      <g transform="translate(26, 31) scale(1.0833333333333333)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#E1141A"/></g>
-      <text x="76" y="40" font-size="15" font-weight="700" fill="#1E0B0C">Email</text>
-      <text x="76" y="60" font-size="11.5" font-weight="400" fill="#7A5E5A">priyaguptaindia56@gma…</text>
+      <rect x="16" y="21" width="46" height="46" rx="10" fill="#E3ECF5" stroke="#D3E1F0" stroke-width="1"/>
+      <g transform="translate(26, 31) scale(1.0833333333333333)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#2474E5"/></g>
+      <text x="76" y="40" font-size="15" font-weight="700" fill="#0C1B2E">Email</text>
+      <text x="76" y="60" font-size="11.5" font-weight="400" fill="#4E6580">priyaguptaindia56@gma…</text>
     </g>
   
 </svg>

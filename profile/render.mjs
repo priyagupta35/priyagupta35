@@ -815,7 +815,7 @@ async function renderStreak(mode) {
       if (inLongest) {
         const delay = (0.35 + streakIdx * 0.08).toFixed(2);
         streakIdx++;
-        graphSvg += `<rect class="st-on" x="${x}" y="${y}" width="${cell}" height="${cell}" rx="2.6" fill="${mode === 'dark' ? '#FF5A5E' : '#E1141A'}" stroke="${p.card}" stroke-width="0.6" style="animation-delay:${delay}s"/>`;
+        graphSvg += `<rect class="st-on" x="${x}" y="${y}" width="${cell}" height="${cell}" rx="2.6" fill="${mode === 'dark' ? p.squares[4] : p.squares[3]}" stroke="${p.card}" stroke-width="0.6" style="animation-delay:${delay}s"/>`;
       }
     });
   });
