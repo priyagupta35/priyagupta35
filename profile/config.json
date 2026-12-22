@@ -1,0 +1,128 @@
+{
+  "username": "priyagupta35",
+  "headerName": "PRIYA",
+  "fullName": "Priya Gupta",
+  "role": "Backend Software Engineer · Java, Spring Boot, Python & Kafka",
+  "location": "Kolkata, India",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "left": 0.38,
+    "top": 0.26,
+    "width": 0.32,
+    "height": 0.37
+  },
+  "palette": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "avatarShades": ["#FBF3EC", "#F6D8D3", "#F4B0A8", "#EB6E69", "#E1141A", "#B50E14", "#6E080C"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "avatarShades": ["#24100F", "#4A0E12", "#7A1016", "#B0141A", "#E1141A", "#F24D52", "#FFB0AC"]
+    }
+  },
+  "about": [
+    {
+      "message": "feat: building event-driven backends with Kafka, FastAPI & Redis GEO",
+      "date": "2026-12"
+    },
+    {
+      "message": "docs: exploring distributed systems, microservices & system design",
+      "date": "2026-10"
+    },
+    {
+      "message": "chore: shipped TechPulse news platform & ExpenseFlow REST API",
+      "date": "2026-08"
+    },
+    {
+      "message": "init: started B.Tech CSBS at NSEC Kolkata (Java, SQL & DSA)",
+      "date": "2023-08"
+    }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "java" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Kafka", "icon": "apachekafka" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Hibernate", "icon": "hibernate" },
+    { "name": "Maven", "icon": "apachemaven" },
+    { "name": "Postman", "icon": "postman" },
+    { "name": "Swagger", "icon": "swagger" },
+    { "name": "Prometheus", "icon": "prometheus" }
+  ],
+  "projects": [
+    {
+      "name": "TechPulse",
+      "url": "https://github.com/priyagupta35/techpulse",
+      "description": "Multi-service tech news platform with scheduled ingestion, JWT auth, and AI-assisted summaries.",
+      "language": "Java",
+      "languageColor": "#B07219",
+      "tags": ["Spring Boot", "Spring AI", "Docker"]
+    },
+    {
+      "name": "LogiStream",
+      "url": "https://github.com/priyagupta35/LogiStream",
+      "description": "Event-driven logistics engine with Kafka workflows, Redis GEO driver discovery, and WebSockets.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["FastAPI", "Kafka", "Redis GEO"]
+    },
+    {
+      "name": "ExpenseFlow",
+      "url": "https://github.com/priyagupta35/ExpenseFlow",
+      "description": "Personal finance REST API with JWT security, user-scoped transactions, and Swagger docs.",
+      "language": "Java",
+      "languageColor": "#B07219",
+      "tags": ["Spring Boot", "PostgreSQL", "JWT"]
+    },
+    {
+      "name": "java-dsa-practice",
+      "url": "https://github.com/priyagupta35/java-dsa-practice",
+      "description": "Hands-on collection of data structures and algorithms implementations in Java.",
+      "language": "Java",
+      "languageColor": "#B07219",
+      "tags": ["DSA", "Algorithms", "Java"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "handle": "priyagupta35.github.io",
+      "url": "https://priyagupta35.github.io",
+      "icon": "globe"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@priyagupta35",
+      "url": "https://github.com/priyagupta35",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "priya-gupta35",
+      "url": "https://www.linkedin.com/in/priya-gupta35",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "priyaguptaindia56@gmail.com",
+      "url": "mailto:priyaguptaindia56@gmail.com",
+      "icon": "gmail"
+    }
+  ]
+}
